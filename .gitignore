@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+img_cache/
+cache/
+renders/
+kadry_*/
+*.jpg
+*.png
+.env
+token*
+*_nie_otwierac*

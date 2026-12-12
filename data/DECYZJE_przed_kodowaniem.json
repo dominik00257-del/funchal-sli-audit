@@ -1,0 +1,53 @@
+{
+ "data": "2026-09-21",
+ "os": [
+  10,
+  11,
+  12,
+  20,
+  21,
+  22,
+  25,
+  26
+ ],
+ "kontrola_dopasowana": [
+  84,
+  93,
+  97,
+  98,
+  138,
+  268,
+  279,
+  298,
+  356,
+  364,
+  538,
+  543,
+  544,
+  606,
+  614,
+  683,
+  841,
+  843,
+  1123,
+  1166,
+  1350,
+  1574
+ ],
+ "matching": "udzial nieba + srednia |Sobel x| na kadrach 2018; zakres osi jako filtr",
+ "po_dopasowaniu": {
+  "niebo_p": 0.237,
+  "kraw_p": 0.118
+ },
+ "decyzje": {
+  "c12": "zostaje, flaga remont_trwa",
+  "c10_c11": "oba, flaga pano_wspolna",
+  "proporcje": "bez przycinania, prop jako kowarianta"
+ },
+ "leak": {
+  "os": 0.438,
+  "kontrola": 0.621,
+  "calosc": 0.634
+ },
+ "zastrzezenie": "matching po cechach tych samych obrazow, ktore beda kodowane"
+}
